@@ -1,19 +1,32 @@
 header {
     background-color: black;
     color: white;
-    height: 
-    450px;
+    height: 450px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .topnav {
-    background-color: aqua;
+    background-color: rgb(77, 77, 77, 0.5);
 }
 
 ul.toplist {
     list-style-type: none;
+    opacity: 1;
+    text-align: center;
+    margin-right: 60px;
 }
 
 ul.toplist li {
     display: inline-block;
-    padding: 20px 25px;
+    padding: 20px 45px;
+    color: rgb(225, 174, 83);
+}
+
+ul.toplist .homelogo {
+    float: left;
+    padding: 10px 1px;
+}
+
+.homelogo img{
+    height: 40px;
 }
