@@ -3,43 +3,9 @@
     padding: 0;
 }
 
-header {
-    background-color: black;
-    color: white;
-    margin: auto;
-    width: 60%;
-    height: 450px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-.topnav {
-    background-color: rgb(77, 77, 77, 0.5);
-    position: sticky;
-    position: -webkit-sticky; /* Safari */
-    top: 0;
-    width: 100%;
-}
-
-ul.toplist {
-    list-style-type: none;
-    opacity: 1;
-    text-align: center;
-    margin-right: 60px;
-}
-
-ul.toplist li {
-    display: inline-block;
-    padding: 20px 45px;
-    color: rgb(225, 174, 83);
-}
-
-ul.toplist .homelogo {
-    float: left;
-    padding: 10px 20px;
-}
-
-.homelogo img{
-    height: 40px;
+@font-face {
+    font-family: pirate;
+    src: url("../fonts/FantaisieArtistique.otf") format("woff"), url("../fonts/FantaisieArtistique.ttf")  format("truetype");
 }
 
 section {
@@ -58,6 +24,7 @@ section.about {
     height: 400px;
     text-align: center;
     line-height: 2;
+    font-family: pirate;
 }
 
 section.about .about_header{
@@ -68,30 +35,6 @@ section.about p{
     font-size: 18px;
 }
 
-main {                       /*header size - footer size*/
-    min-height: calc(100vh - 450px - 40px);
-}
 
-footer {
-    background-color: rgb(88, 88, 88);
-    color: white;
-    margin: auto;
-    width: 60%;
-    height: 40px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-ul.footlist {
-    list-style-type: none;
-    text-align: center;
-    margin-right: 60px;
-}
-
-ul.footlist li {
-    display: inline-block;
-    padding: 5px 45px;
-    padding-top: 11px;
-    color: rgb(225, 174, 83);
-}
 
 

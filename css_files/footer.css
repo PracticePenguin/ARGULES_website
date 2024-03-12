@@ -1,0 +1,33 @@
+main {                       /*header size - footer size*/
+    min-height: calc(100vh - 450px - 40px);
+}
+
+footer {
+    background-color: rgb(88, 88, 88);
+    color: white;
+    margin: auto;
+    width: 60%;
+    height: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul.footlist {
+    list-style-type: none;
+    text-align: center;
+    margin-right: 60px;
+}
+
+ul.footlist li {
+    display: inline-block;
+    padding: 5px 45px;
+    padding-top: 11px;
+}
+
+ul.footlist a {
+    color: rgb(225, 174, 83);
+    text-decoration: none;
+}
+
+ul.footlist a:visited {
+    color: rgb(225, 174, 83);
+}
