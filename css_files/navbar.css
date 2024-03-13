@@ -36,3 +36,8 @@ ul.toplist .homelogo {
 .homelogo img{
     height: 40px;
 }
+
+ul.toplist a {
+    color: rgb(225, 174, 83);
+    text-decoration: none;
+}
