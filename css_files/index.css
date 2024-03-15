@@ -4,8 +4,13 @@
 }
 
 @font-face {
-    font-family: pirate;
-    src: url("../fonts/FantaisieArtistique.otf") format("woff"), url("../fonts/FantaisieArtistique.ttf")  format("truetype");
+    font-family: grafitti_body;
+    src: url("../fonts/adrip1.ttf")  format("truetype");
+}
+
+@font-face {
+    font-family: grafitti_title;
+    src: url("../fonts/urban\ decay.ttf")  format("truetype");
 }
 
 section {
@@ -17,22 +22,48 @@ section.about div{
 }
 
 section.about {
-    background-color: aqua;
+    background-image: url("../images/cement_wall.jpeg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
     width: 60%;
+    min-width: 1150px;
     margin: auto;
     margin-top: 0;
-    height: 400px;
+    height: 600px;
     text-align: center;
     line-height: 2;
-    font-family: pirate;
+    position: relative;
+    font-family: grafitti_body;
 }
 
 section.about .about_header{
-    font-size: 50px;
+    font-size: 70px;
+    position: relative;
+    top: -40px;
+    mix-blend-mode: multiply;
+    color: rgb(48, 48, 48);
 }
 
 section.about p{
-    font-size: 18px;
+    font-size: 40px;
+    mix-blend-mode: multiply;
+    color: rgb(48, 48, 48);
+}
+
+body{
+    background-image: linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));
+    background-size: auto;
+    background-repeat: no-repeat;
+}
+
+header {
+    background-image: url("../images/myst_figure.jpeg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+hr.solid {
+    border: 3px solid #bbb;
 }
 
 
