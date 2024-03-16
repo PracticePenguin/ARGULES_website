@@ -15,6 +15,7 @@
 
 section {
     font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
 }
 
 section.about div{
@@ -22,50 +23,39 @@ section.about div{
 }
 
 section.about {
-    background-image: url("../images/cement_wall.jpeg");
+    background-color: rgba(11, 11, 11, 0.7);
     background-size: 100% 100%;
     background-repeat: no-repeat;
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    margin-top: 0;
     height: 600px;
     text-align: center;
     line-height: 2;
     position: relative;
-    font-family: grafitti_body;
+    color: white;
 }
 
 section.about .about_header{
     font-size: 70px;
     position: relative;
     top: -40px;
-    mix-blend-mode: multiply;
-    color: rgb(48, 48, 48);
+    font-family: grafitti_body;
 }
 
 section.about p{
-    font-size: 40px;
-    mix-blend-mode: multiply;
-    color: rgb(48, 48, 48);
+    font-size: 30px;
 }
 
 body{
     background-image: linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));
-    background-size: auto;
+    background-size: 100%;
+    min-height: 100vh;
     background-repeat: no-repeat;
 }
 
 header {
     background-image: url("../images/myst_figure.jpeg");
-    background-size: 100%;
+    background-size: 100% 160%;
     background-repeat: no-repeat;
 }
-
-hr.solid {
-    border: 3px solid #bbb;
-}
-
-
-
-

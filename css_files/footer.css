@@ -1,15 +1,13 @@
-main {                       /*header size - footer size*/
-    min-height: calc(100vh - 450px - 40px);
-}
-
 footer {
-    background-color: rgb(88, 88, 88);
+    background-color: rgba(11, 11, 11, 0.7);
     color: white;
     margin: auto;
     width: 60%;
     min-width: 1150px;
     height: 40px;
     font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5px;
+    border-radius: 10px;
 }
 
 ul.footlist {
@@ -22,6 +20,7 @@ ul.footlist li {
     display: inline-block;
     padding: 5px 45px;
     padding-top: 11px;
+    font-weight: bold;
 }
 
 ul.footlist a {
