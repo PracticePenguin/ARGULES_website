@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    font-family: "Comic Sans MS", "Comic Sans";
+    border-radius: 10px;
+}
+
+section.requests {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 60%;
+    min-width: 1150px;
+    margin: auto;
+    height: 600px;
+    text-align: center;
+    line-height: 2;
+    position: relative;
+    color: white;
+}
+
+body{
+    background-image: url("../images/stewie.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-attachment: fixed;
+    background-size: 100%;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(15px);
+    background-position: 0px -200px;
+}
+
+header {
+    background-image: url("../images/stewie.jpg");
+    background-size: 100% 200%;
+    background-repeat: no-repeat;
+    background-position: 0px -50px;
+}

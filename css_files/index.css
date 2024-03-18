@@ -5,7 +5,7 @@
 
 @font-face {
     font-family: grafitti_body;
-    src: url("../fonts/adrip1.ttf")  format("truetype");
+    src: url("../fonts/beatstreet.ttf")  format("truetype");
 }
 
 @font-face {
@@ -14,7 +14,7 @@
 }
 
 section {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Comic Sans MS", "Comic Sans";
     border-radius: 10px;
 }
 
@@ -23,7 +23,7 @@ section.about div{
 }
 
 section.about {
-    background-color: rgba(11, 11, 11, 0.7);
+    background-color: rgba(11, 11, 11, 0.87);
     background-size: 100% 100%;
     background-repeat: no-repeat;
     width: 60%;
@@ -37,7 +37,7 @@ section.about {
 }
 
 section.about .about_header{
-    font-size: 70px;
+    font-size: 90px;
     position: relative;
     top: -40px;
     font-family: grafitti_body;
@@ -48,10 +48,12 @@ section.about p{
 }
 
 body{
-    background-image: linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));
+    background-image: url("../images/myst_figure.jpeg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-attachment: fixed;
     background-size: 100%;
     min-height: 100vh;
     background-repeat: no-repeat;
+    backdrop-filter: blur(15px);
 }
 
 header {
