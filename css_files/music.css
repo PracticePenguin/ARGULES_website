@@ -23,12 +23,11 @@ section.music {
 }
 
 body{
-    background-image: url("../images/stewie.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-image: url("../images/stewie_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
     background-size: 100%;
     min-height: 100vh;
     background-repeat: no-repeat;
-    backdrop-filter: blur(15px);
     background-position: 0px -200px;
 }
 

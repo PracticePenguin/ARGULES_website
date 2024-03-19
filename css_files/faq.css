@@ -8,7 +8,7 @@ section {
     border-radius: 10px;
 }
 
-section.requests {
+section.faq {
     background-color: rgba(11, 11, 11, 0.87);
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -23,18 +23,17 @@ section.requests {
 }
 
 body{
-    background-image: url("../images/stewie.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-image: url("../images/jack_sparrow_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
     background-size: 100%;
     min-height: 100vh;
     background-repeat: no-repeat;
-    backdrop-filter: blur(15px);
-    background-position: 0px -200px;
+    background-position: 0px -150px;
 }
 
 header {
-    background-image: url("../images/stewie.jpg");
-    background-size: 100% 200%;
+    background-image: url("../images/jack_sparrow.jpg");
+    background-size: 100% 250%;
     background-repeat: no-repeat;
     background-position: 0px -50px;
 }
