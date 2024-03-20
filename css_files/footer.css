@@ -1,13 +1,13 @@
 footer {
     background-color: rgba(11, 11, 11, 0.87);
-    color: white;
     margin: auto;
     width: 60%;
     min-width: 1150px;
     height: 160px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
     margin-top: 5px;
     border-radius: 10px;
+    color: rgb(225, 225, 225);
 }
 
 div.footdiv{
@@ -26,19 +26,19 @@ ul.footlist {
 ul.footlist li {
     display: grid;
     padding: 0px 45px;
-    padding-top: 11px;
+    padding-top: 10px;
     font-weight: bold;
     font-size: 16px;
     line-height: 1;
 }
 
 ul.footlist a {
-    color: rgb(255, 255, 255);
+    color: white;
     text-decoration: none;
 }
 
 ul.footlsit a:visited {
-    color: rgb(255, 255, 255);
+    color: white;
 }
 
 ul.footlist .foottitle{
