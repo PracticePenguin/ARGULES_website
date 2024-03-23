@@ -4,8 +4,8 @@
 }
 
 @font-face {
-    font-family: grafitti_body;
-    src: url("../fonts/beatstreet.ttf")  format("truetype");
+    font-family: Fantaisie;
+    src: url("../fonts/FantaisieArtistique.ttf")  format("truetype");
 }
 
 section {
@@ -20,7 +20,7 @@ section.music {
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    height: 600px;
+    height: 1100px;
     text-align: center;
     line-height: 2;
     position: relative;
@@ -29,7 +29,7 @@ section.music {
 
 section.music h1{
     font-size: 90px;
-    font-family: grafitti_body;
+    font-family: Fantaisie;
 }
 
 body{
@@ -46,4 +46,29 @@ header {
     background-size: 100% 200%;
     background-repeat: no-repeat;
     background-position: 0px -50px;
+}
+
+ul.music_list{
+    list-style-type: none;
+    
+}
+
+ul.music_list li{
+    padding: 10px 20px;
+    float: left;
+    margin-left: 70px;
+}
+
+ul.music_list img{
+    height: 250px;
+}
+
+ul.music_list h1{
+    font-size: 28px;
+    width: 250px;
+}
+
+ul.music_list a{
+    color: white;
+    text-decoration: none;
 }

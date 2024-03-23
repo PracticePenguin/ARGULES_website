@@ -4,8 +4,8 @@
 }
 
 @font-face {
-    font-family: grafitti_body;
-    src: url("../fonts/beatstreet.ttf")  format("truetype");
+    font-family: Fantaisie;
+    src: url("../fonts/FantaisieArtistique.ttf")  format("truetype");
 }
 
 section {
@@ -24,15 +24,16 @@ section.contact {
     text-align: center;
     position: relative;
     color: white;
+    line-height: 2;
 }
 
 section.contact h1{
     font-size: 90px;
-    font-family: grafitti_body;
+    font-family: Fantaisie;
 }
 
 body{
-    background-image: url("../images/stewie_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-image: url("../images/fire_car_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
     background-size: 100%;
     min-height: 100vh;
@@ -41,10 +42,10 @@ body{
 }
 
 header {
-    background-image: url("../images/stewie.jpg");
-    background-size: 100% 200%;
+    background-image: url("../images/fire_car.jpeg");
+    background-size: 100%;
     background-repeat: no-repeat;
-    background-position: 0px -50px;
+    background-position: 0px -150px;
 }
 
 section.contact p{

@@ -9,8 +9,8 @@
 }
 
 @font-face {
-    font-family: grafitti_title;
-    src: url("../fonts/urban\ decay.ttf")  format("truetype");
+    font-family: Fantaisie;
+    src: url("../fonts/FantaisieArtistique.ttf")  format("truetype");
 }
 
 section {
@@ -40,7 +40,7 @@ section.about .about_header{
     font-size: 90px;
     position: relative;
     top: -40px;
-    font-family: grafitti_body;
+    font-family: Fantaisie;
 }
 
 section.about p{
@@ -48,16 +48,16 @@ section.about p{
 }
 
 body{
-    background-image: url("../images/myst_figure.jpeg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-image: url("../images/PiratesOfElectroCover_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
     background-size: 100%;
     min-height: 100vh;
     background-repeat: no-repeat;
-    backdrop-filter: blur(15px);
+    background-position: 0px -200px;
 }
 
 header {
-    background-image: url("../images/myst_figure.jpeg");
-    background-size: 100% 160%;
+    background-image: url("../images/PiratesOfElectroCover.jpg");
+    background-size: 100%;
     background-repeat: no-repeat;
 }
