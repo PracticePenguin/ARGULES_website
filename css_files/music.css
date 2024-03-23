@@ -20,11 +20,12 @@ section.music {
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    height: 1100px;
+    height: 1200px;
     text-align: center;
     line-height: 2;
     position: relative;
     color: white;
+    display: grid;
 }
 
 section.music h1{
@@ -35,7 +36,7 @@ section.music h1{
 body{
     background-image: url("../images/stewie_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
-    background-size: 100%;
+    background-size: 100% 200%;
     min-height: 100vh;
     background-repeat: no-repeat;
     background-position: 0px -200px;
@@ -54,13 +55,36 @@ ul.music_list{
 }
 
 ul.music_list li{
-    padding: 10px 20px;
+    padding: 25px 20px;
     float: left;
     margin-left: 70px;
 }
 
 ul.music_list img{
     height: 250px;
+}
+
+button{
+    display: inline-block;
+    padding: 10px 70px;
+    font-size: 28px;
+    font-weight: bold;
+    background-color: rgb(39, 39, 39);
+    color: rgb(205, 144, 39);
+    border: 2px solid;
+    border-color: rgb(205, 144, 39);
+    cursor: pointer;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
+}
+
+button:active{
+    background-color: rgb(205, 144, 39);
+    color: white;
+}
+
+button:hover{
+    background-color: rgb(205, 144, 39);
+    color: white;
 }
 
 ul.music_list h1{
