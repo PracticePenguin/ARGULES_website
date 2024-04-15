@@ -4,27 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <!--JS files-->
-    
     <!--all css files-->
     <link rel="stylesheet" href="/css_files/index.css">
     <link rel="stylesheet" href="/css_files/navbar.css">
     <link rel="stylesheet" href="/css_files/footer.css">
 </head>
 <body>
-    <header id="web_header">
+    <header class="chwidth dw">
         <!--top navbar-->
-        <nav class="topnav">
-            <ul class="toplist">
+        <nav class="topnav desktop">
+            <ul class="toplist desktop">
                 <li class="homelogo"><a href="#"><img src="/images/logo.jpg" alt="logo"></a></li>
                 <li><a href="music.html">MUSIC</a></li>
                 <li><a href="faq.html">FAQ</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
+            </ul> 
+        </nav>
+        <nav class="mtopnav mobile">
+            <ul class="toplist mobile">
+                <li class="homelogo"><a href="#"><img src="/images/logo.jpg" alt="logo"></a></li>
+                <li class="dropdownli">
+                    <div class="dropdown-menu">
+                        <div class="menu-line"></div>
+                        <div class="menu-line"></div>
+                        <div class="menu-line"></div>
+                    </div>
+                </li>
             </ul>
         </nav>
     </header>
+    <!--main section-->
     <main>
-        <section class="about">
+        <section class="about desktop">
+            <div class="dv_header">
+                <h1 class="about_header"><b>ARGULES</b></h1>
+                <p>ARGULES is a young pirate who timetraveled to 2021 to save the world with electro shanty and bump house. </p>
+                <p>His mission is to bring back the team spirit of pirates and sailors in order to master current challenges around the world.</p>
+            </div>
+        </section>
+        <section class="mabout mobile">
             <div class="dv_header">
                 <h1 class="about_header"><b>ARGULES</b></h1>
                 <p>ARGULES is a young pirate who timetraveled to 2021 to save the world with electro shanty and bump house. </p>
@@ -32,7 +50,7 @@
             </div>
         </section>
     </main>
-    <footer id="web_footer">
+    <footer id="web_footer" class="chwidth dw">
         <div class="footdiv">
             <ul class="footlist">
                 <li class="foottitle">Social Media</li>
@@ -49,7 +67,7 @@
             </ul>
         </div>
     </footer>
-    <!--scripts-->
-    
 </body>
+<!--scripts-->
+<script src="js_files/isMobile.js"></script>
 </html>

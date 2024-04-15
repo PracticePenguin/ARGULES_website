@@ -61,3 +61,37 @@ header {
     background-size: 100%;
     background-repeat: no-repeat;
 }
+
+/*MOBILE - DESKTOP*/
+
+.hidden{
+    display: none;
+}
+
+section.mabout {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 90%;
+    margin: auto;
+    height: 600px;
+    text-align: center;
+    line-height: 1.5;
+    position: relative;
+    color: white;
+}
+
+section.mabout div{
+    padding: 80px 50px;
+}
+
+section.mabout .about_header{
+    font-size: 40px;
+    position: relative;
+    top: -40px;
+    font-family: Fantaisie;
+}
+
+section.mabout p{
+    font-size: 18px;
+}

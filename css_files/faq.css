@@ -3,6 +3,11 @@
     padding: 0;
 }
 
+@font-face {
+    font-family: Fantaisie;
+    src: url("../fonts/FantaisieArtistique.ttf")  format("truetype");
+}
+
 section {
     font-family: Candara, "Trebuchet MS", "Segoe UI";
     border-radius: 10px;
@@ -20,6 +25,11 @@ section.faq {
     line-height: 2;
     position: relative;
     color: white;
+}
+
+section.faq h1{
+    font-size: 90px;
+    font-family: Fantaisie;
 }
 
 body{

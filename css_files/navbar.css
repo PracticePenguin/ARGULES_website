@@ -3,12 +3,20 @@ header {
     color: white;
     margin: auto;
     width: 60%;
-    min-width: 1150px;
     height: 450px;
     font-family: Candara, "Trebuchet MS", "Segoe UI";
     margin-bottom: 5px;
     border-bottom-left-radius: 10px;
     border-bottom-right-radius: 10px;
+}
+
+.dw{
+    min-width: 1150px;
+}
+
+.mw{
+    width: 90%;
+    height: 250px;
 }
 
 .topnav {
@@ -41,4 +49,23 @@ ul.toplist .homelogo {
 ul.toplist a {
     color: rgb(225, 174, 83);
     text-decoration: none;
+}
+
+/*MOBILE*/
+.menu-line{
+    width: 35px;
+    height: 5px;
+    background-color: white;
+    margin: 6px 0;
+}
+
+ul.toplist .dropdownli{
+    float: right;
+    padding: 10px 20px;
+    margin-right: -50px;
+}
+
+.mtopnav{
+    background-color: rgba(38, 34, 34, 0.87);
+    height: 60px;
 }

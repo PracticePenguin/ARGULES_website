@@ -20,7 +20,7 @@ section.contact {
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    height: 300px;
+    height: 400px;
     text-align: center;
     position: relative;
     color: white;
@@ -50,4 +50,12 @@ header {
 
 section.contact p{
     font-size: 30px;
+}
+
+section.contact div{
+    padding: 0px 50px;
+}
+
+span{
+    color: rgb(225, 174, 83);
 }
