@@ -69,3 +69,25 @@ ul.toplist .dropdownli{
     background-color: rgba(38, 34, 34, 0.87);
     height: 60px;
 }
+
+.myLinks a{
+    color: rgb(225, 174, 83);
+    text-decoration: none;
+    padding: 16px 20px;
+    font-size: 17px;
+    display: block;
+    background-color: rgba(38, 34, 34);
+}
+
+.myLinks a:active{
+    background-color: rgba(106, 106, 106);
+}
+
+.myLinks a:hover{
+    background-color: rgba(106, 106, 106);
+}
+
+.myLinks{
+    display: none;
+    list-style-type: none;
+}
