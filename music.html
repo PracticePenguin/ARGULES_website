@@ -12,19 +12,38 @@
     <link rel="stylesheet" href="/css_files/footer.css">
 </head>
 <body>
-    <header id="web_header">
+    <header class="chwidth dw">
         <!--top navbar-->
-        <nav class="topnav">
-            <ul class="toplist">
+        <nav class="topnav desktop">
+            <ul class="toplist desktop">
                 <li class="homelogo"><a href="index.html"><img src="/images/logo.jpg" alt="logo"></a></li>
                 <li><a href="#">MUSIC</a></li>
                 <li><a href="faq.html">FAQ</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
+            </ul> 
+        </nav>
+        <nav class="mtopnav mobile">
+            <ul class="toplist mobile">
+                <li class="homelogo"><a href="index.html"><img src="/images/logo.jpg" alt="logo"></a></li>
+                <li class="dropdownli">
+                    <a href="javascript:void(0);" onclick="dropdown()">
+                        <div class="dropdown-menu">
+                            <div class="menu-line"></div>
+                            <div class="menu-line"></div>
+                            <div class="menu-line"></div>
+                        </div>
+                    </a>
+                </li>
             </ul>
         </nav>
+        <ul class="myLinks" id="mLinks">
+            <li><a href="#">MUSIC</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul> 
     </header>
     <main>
-        <section class="music">
+        <section class="music desktop">
             <div><h1 class="msection_title">MY MUSIC</h1></div>
             <div>
                 <ul class="music_list">
@@ -58,9 +77,43 @@
                 <button onclick="location.href='https://www.tiktok.com/@thats.mindblowing'">Listen to more</button>
             </div>
         </section>
+        <section class="m_music mobile">
+            <div><h1 class="mobile_msection_title">MY MUSIC</h1></div>
+            <div>
+                <ul class="music_list">
+                    <li>
+                        <a href="https://open.spotify.com/intl-de/album/6Mgz7HvR3npK2R0GOXWLg2?si=t1NLlDtwQo-vRvzDjbhlUQ">
+                            <img class="m_img" src="images/PiratesOfElectroCover.jpg" alt="PiratesOfElectro">
+                            <h1>PiratesOfElectro</h1>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://open.spotify.com/intl-de/album/1GVgQk3sorAz5LhY323PWR?si=Z3ghGU4xRNCfVe3rVRogIw">
+                            <img class="m_img" src="images/fire_car.jpeg" alt="GimmeThatFuego">
+                            <h1>Gimme That Fuego</h1>
+                        </a> 
+                    </li>
+                    <li>
+                        <a href="https://open.spotify.com/intl-de/album/5gnrwcCgG7oxVSO0pm6LI6?si=JgYCu-u-QdqnxVSDHOcj4w">
+                            <img class="m_img" src="images/MYOWNSOUL_COVER.jpg" alt="MyOwnSooul">
+                            <h1>My Own Soul</h1>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://open.spotify.com/intl-de/album/5bvm0zT3zM3PTFoS1N5ceF?si=Hdmg_XfUQMSJE8hQv7lCNw">
+                            <img class="m_img" src="images/wellerman.jpg" alt="Wellerman">
+                            <h1>Wellerman - Sea Shanty</h1>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <button onclick="location.href='https://www.tiktok.com/@thats.mindblowing'">Listen to more</button>
+            </div>
+        </section>
     </main>
-    <footer id="web_footer">
-        <div class="footdiv">
+    <footer id="web_footer" class="chwidth dw desktop">
+        <div class="footdiv desktop">
             <ul class="footlist">
                 <li class="foottitle">Social Media</li>
                 <li><a href="https://www.instagram.com/argules_music/">Instagram</a></li>
@@ -76,7 +129,25 @@
             </ul>
         </div>
     </footer>
+    <footer class="mfooter chwidth dw mobile">
+        <div class="footdiv">
+            <ul class="mfootlist">
+                <li class="foottitle">Social Media</li>
+                <li><a href="https://www.instagram.com/argules_music/">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@ARGULES">YouTube</a></li>
+                <li><a href="https://www.tiktok.com/@thats.mindblowing">TikTok</a></li>
+            </ul>
+            <ul class="mfootlist">
+                <li class="foottitle">Full Songs</li>
+                <li ><a href="https://open.spotify.com/intl-de/artist/4GkyqXhLJ5HeSMIx54Fqqm">Spotify</a></li>
+                <li ><a href="https://music.youtube.com/channel/UCZvN1OXGLsAn4gQMO7w2UuQ">Youtube Music</a></li>
+                <li ><a href="https://music.apple.com/de/artist/argules/1550087706">Apple Music</a></li>
+                <li ><a href="https://www.amazon.de/music/player/artists/B08TLV9MWJ/argules">Amazon Music</a></li>
+            </ul>
+        </div>
+    </footer>
     <!--scripts-->
-    
+    <script src="js_files/isMobile.js"></script>
+    <script src="js_files/navlinks.js"></script>
 </body>
 </html>

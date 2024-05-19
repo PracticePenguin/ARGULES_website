@@ -59,3 +59,36 @@ section.contact div{
 span{
     color: rgb(225, 174, 83);
 }
+
+/* MOBILE - DESKTOP*/
+
+.hidden {
+    display: none !important;
+}
+
+section.mcontact {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 90%;
+    margin: auto;
+    height: 400px;
+    text-align: center;
+    position: relative;
+    color: white;
+    line-height: 2;
+}
+
+section.mcontact h1{
+    font-size: 40px;
+    font-family: Fantaisie;
+    padding-top: 30px;
+}
+
+section.mcontact p{
+    font-size: 18px;
+}
+
+section.mcontact div{
+    padding: 0px 50px;
+}

@@ -96,3 +96,33 @@ ul.music_list a{
     color: white;
     text-decoration: none;
 }
+
+/* MOBILE - DESKTOP*/
+
+.hidden{
+    display: none !important;
+}
+
+section.m_music {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 90%;
+    margin: auto;
+    height: 1300px;
+    text-align: center;
+    line-height: 2;
+    position: relative;
+    color: white;
+    display: grid;
+}
+
+section.m_music .mobile_msection_title{
+    font-size: 40px;
+    font-family: Fantaisie;
+    padding-top: 30px;
+}
+
+.m_img{
+    height: 100px !important;
+}
