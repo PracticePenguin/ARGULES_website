@@ -109,7 +109,7 @@ section.m_music {
     background-repeat: no-repeat;
     width: 90%;
     margin: auto;
-    height: 1300px;
+    height: 1400px;
     text-align: center;
     line-height: 2;
     position: relative;
@@ -124,5 +124,31 @@ section.m_music .mobile_msection_title{
 }
 
 .m_img{
-    height: 100px !important;
+    height: 150px !important;
+}
+
+ul.m_music_list{
+    list-style-type: none;
+    
+}
+
+ul.m_music_list li{
+    padding: 15px 20px;
+    display: inline-block;
+    
+}
+
+ul.m_music_list h1{
+    font-size: 28px;
+    width: 250px;
+}
+
+ul.m_music_list a{
+    color: white;
+    text-decoration: none;
+}
+
+.last_item a{
+    top: 58px;
+    position: relative;
 }
