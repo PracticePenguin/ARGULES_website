@@ -13,6 +13,8 @@ section {
     border-radius: 10px;
 }
 
+/*FAQ*/
+
 section.faq {
     background-color: rgba(11, 11, 11, 0.87);
     background-size: 100% 100%;
@@ -30,6 +32,77 @@ section.faq {
 section.faq h1{
     font-size: 90px;
     font-family: Fantaisie;
+}
+
+ul.questions{
+    list-style-type: none;
+    display: grid;
+    text-align: left;
+    padding: 25px 40px;
+}
+
+ul.questions li{
+    padding-top: 30px;
+}
+
+ul.questions h1{
+    font-size: 32px;
+}
+
+ul.questions p{
+    font-size: 22px;
+}
+
+/*Achievements*/
+
+section {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 60%;
+    min-width: 1150px;
+    margin: auto;
+    height: 600px;
+    text-align: center;
+    line-height: 2;
+    position: relative;
+    color: white;
+}
+
+section.faq{
+    margin-bottom: 5px;
+}
+
+section.milestones h1{
+    font-size: 90px;
+    font-family: Fantaisie;
+}
+
+ul.achievements{
+    list-style-type: none;
+    display: grid;
+    text-align: left;
+    padding: 25px 40px;
+}
+
+ul.achievements li{
+    padding-top: 30px;
+}
+
+ul.achievements h1{
+    font-size: 32px;
+}
+
+ul.achievements p{
+    font-size: 22px;
+}
+
+.hrline{
+    height:2px;
+    border-width:0;
+    border-radius: 20px;
+    color:white;
+    background-color:white;
 }
 
 body{
