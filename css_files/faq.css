@@ -55,14 +55,14 @@ ul.questions p{
 
 /*Achievements*/
 
-section {
+section.milestones {
     background-color: rgba(11, 11, 11, 0.87);
     background-size: 100% 100%;
     background-repeat: no-repeat;
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    height: 600px;
+    height: 800px;
     text-align: center;
     line-height: 2;
     position: relative;
@@ -76,6 +76,7 @@ section.faq{
 section.milestones h1{
     font-size: 90px;
     font-family: Fantaisie;
+    padding-top: 10px;
 }
 
 ul.achievements{
@@ -83,26 +84,50 @@ ul.achievements{
     display: grid;
     text-align: left;
     padding: 25px 40px;
+    position: relative;
+    left: 40px;
 }
 
 ul.achievements li{
-    padding-top: 30px;
+    padding-top: 5px;
 }
 
 ul.achievements h1{
-    font-size: 32px;
+    font-size: 28px;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
 }
 
 ul.achievements p{
     font-size: 22px;
 }
 
+ul.inbl{
+    list-style-type: none;
+}
+
+ul.inbl li{
+    display: inline-block;
+    padding-right: 10px;
+}
+
+ul.inbl a{
+    color: rgb(225, 174, 83);
+    text-decoration: none;
+}
+
+.vl {
+    border-left: 6px solid rgb(225, 174, 83);
+    height: 28px;
+    position: relative;
+    top: 3px;
+}
+
 .hrline{
     height:2px;
     border-width:0;
     border-radius: 20px;
-    color:white;
-    background-color:white;
+    color:rgb(230, 230, 230);
+    background-color:rgb(230, 230, 230);
 }
 
 body{
