@@ -12,16 +12,35 @@
     <link rel="stylesheet" href="/css_files/footer.css">
 </head>
 <body>
-    <header id="web_header">
+    <header class="chwidth dw">
         <!--top navbar-->
-        <nav class="topnav">
-            <ul class="toplist">
+        <nav class="topnav desktop">
+            <ul class="toplist desktop">
                 <li class="homelogo"><a href="index.html"><img src="/images/logo.jpg" alt="logo"></a></li>
                 <li><a href="music.html">MUSIC</a></li>
-                <li><a href="#">FAQ</a></li>
+                <li><a href="faq.html">FAQ</a></li>
                 <li><a href="contact.html">CONTACT</a></li>
+            </ul> 
+        </nav>
+        <nav class="mtopnav mobile">
+            <ul class="toplist mobile">
+                <li class="homelogo"><a href="index.html"><img src="/images/logo.jpg" alt="logo"></a></li>
+                <li class="dropdownli">
+                    <a href="javascript:void(0);" onclick="dropdown()">
+                        <div class="dropdown-menu">
+                            <div class="menu-line"></div>
+                            <div class="menu-line"></div>
+                            <div class="menu-line"></div>
+                        </div>
+                    </a>
+                </li>
             </ul>
         </nav>
+        <ul class="myLinks" id="mLinks">
+            <li><a href="music.html">MUSIC</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+        </ul> 
     </header>
     <main>
         <section class="faq">
@@ -85,8 +104,8 @@
             </div>
         </section>
     </main>
-    <footer id="web_footer">
-        <div class="footdiv">
+    <footer id="web_footer" class="chwidth dw desktop">
+        <div class="footdiv desktop">
             <ul class="footlist">
                 <li class="foottitle">Social Media</li>
                 <li><a href="https://www.instagram.com/argules_music/">Instagram</a></li>
@@ -102,7 +121,25 @@
             </ul>
         </div>
     </footer>
+    <footer class="mfooter chwidth dw mobile">
+        <div class="footdiv">
+            <ul class="mfootlist">
+                <li class="foottitle">Social Media</li>
+                <li><a href="https://www.instagram.com/argules_music/">Instagram</a></li>
+                <li><a href="https://www.youtube.com/@ARGULES">YouTube</a></li>
+                <li><a href="https://www.tiktok.com/@thats.mindblowing">TikTok</a></li>
+            </ul>
+            <ul class="mfootlist">
+                <li class="foottitle">Full Songs</li>
+                <li ><a href="https://open.spotify.com/intl-de/artist/4GkyqXhLJ5HeSMIx54Fqqm">Spotify</a></li>
+                <li ><a href="https://music.youtube.com/channel/UCZvN1OXGLsAn4gQMO7w2UuQ">Youtube Music</a></li>
+                <li ><a href="https://music.apple.com/de/artist/argules/1550087706">Apple Music</a></li>
+                <li ><a href="https://www.amazon.de/music/player/artists/B08TLV9MWJ/argules">Amazon Music</a></li>
+            </ul>
+        </div>
+    </footer>
     <!--scripts-->
-    
+    <script src="js_files/isMobile.js"></script>
+    <script src="js_files/navlinks.js"></script>
 </body>
 </html>

@@ -145,3 +145,9 @@ header {
     background-repeat: no-repeat;
     background-position: 0px -50px;
 }
+
+/* MOBILE - DESKTOP*/
+
+.hidden{
+    display: none !important;
+}
