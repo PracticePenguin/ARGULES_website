@@ -151,3 +151,88 @@ header {
 .hidden{
     display: none !important;
 }
+
+section.m_milestones {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 90%;
+    margin: auto;
+    height: 700px;
+    text-align: center;
+    line-height: 2;
+    position: relative;
+    color: white;
+}
+
+section.m_milestones h1{
+    font-size: 40px;
+    font-family: Fantaisie;
+    padding-top: 20px;
+}
+
+ul.m_achievements{
+    list-style-type: none;
+    display: grid;
+    text-align: left;
+    padding: 25px 40px;
+    position: relative;
+    left: 40px;
+}
+
+ul.m_achievements li{
+    padding-top: 5px;
+}
+
+ul.m_achievements h1{
+    font-size: 24px;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
+}
+
+ul.m_achievements p{
+    font-size: 18px;
+}
+
+/*FAQ*/
+
+section.m_faq {
+    background-color: rgba(11, 11, 11, 0.87);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 90%;
+    margin: auto;
+    height: 600px;
+    text-align: center;
+    line-height: 2;
+    position: relative;
+    color: white;
+}
+
+section.m_faq h1{
+    font-size: 40px;
+    font-family: Fantaisie;
+    padding-top: 20px;
+}
+
+section.m_faq{
+    margin-bottom: 5px;
+}
+
+ul.m_questions{
+    list-style-type: none;
+    display: grid;
+    text-align: left;
+    padding: 25px 40px;
+}
+
+ul.m_questions li{
+    padding-top: 30px;
+}
+
+ul.m_questions h1{
+    font-size: 28px;
+}
+
+ul.m_questions p{
+    font-size: 18px;
+}
