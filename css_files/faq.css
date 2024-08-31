@@ -11,6 +11,8 @@
 section {
     font-family: Candara, "Trebuchet MS", "Segoe UI";
     border-radius: 10px;
+    overflow-y: scroll;
+    overflow-x: hidden;
 }
 
 /*FAQ*/
@@ -177,7 +179,7 @@ ul.m_achievements{
     text-align: left;
     padding: 25px 40px;
     position: relative;
-    left: 40px;
+    left: 15px;
 }
 
 ul.m_achievements li{
@@ -185,12 +187,12 @@ ul.m_achievements li{
 }
 
 ul.m_achievements h1{
-    font-size: 24px;
+    font-size: 16px;
     font-family: Candara, "Trebuchet MS", "Segoe UI";
 }
 
 ul.m_achievements p{
-    font-size: 18px;
+    font-size: 14px;
 }
 
 /*FAQ*/

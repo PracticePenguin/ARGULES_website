@@ -44,4 +44,12 @@ function faqToDesktop(){
     }
 }
 
-faqToMobile();
+function faqdetectPlatform(){
+    if (screen.width < screen.height) {
+        faqToMobile();
+    } else {
+        faqToDesktop();
+    }
+}
+
+faqdetectPlatform();

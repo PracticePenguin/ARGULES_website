@@ -7,6 +7,7 @@ footer {
     margin-top: 5px;
     border-radius: 10px;
     color: rgb(225, 225, 225);
+    overflow: scroll;
 }
 
 div.footdiv{
@@ -58,9 +59,9 @@ ul.mfootlist {
 ul.mfootlist li {
     display: grid;
     padding: 0px 45px;
-    padding-top: 10px;
+    padding-top: 8px;
     font-weight: bold;
-    font-size: 16px;
+    font-size: 14px;
     line-height: 1;
 }
 
@@ -76,9 +77,9 @@ ul.mfootlist a:visited {
 ul.mfootlist .foottitle{
     font-weight: bold;
     color: rgb(225, 174, 83);
-    font-size: 18px;
+    font-size: 16px;
 }
 
 .mfooter{
-    height: 160px;
+    height: 200px;
 }

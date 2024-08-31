@@ -1,3 +1,4 @@
+
 function toMobile(){
     var elements = document.querySelectorAll(".desktop");
     for(var i = 0; i < elements.length; i++){
@@ -30,4 +31,12 @@ function toDesktop(){
     }
 }
 
-toDesktop();
+function detectPlatform(){
+    if (screen.width < screen.height) {
+        toMobile();
+    } else {
+        toDesktop();
+    }
+}
+
+detectPlatform();

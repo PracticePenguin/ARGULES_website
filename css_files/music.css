@@ -11,6 +11,7 @@
 section {
     font-family: Candara, "Trebuchet MS", "Segoe UI";
     border-radius: 10px;
+    overflow: scroll;
 }
 
 section.music {
@@ -151,4 +152,8 @@ ul.m_music_list a{
 .last_item a{
     top: 58px;
     position: relative;
+}
+
+.m_button{
+    font-size: 20px;
 }
