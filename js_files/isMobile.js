@@ -13,6 +13,10 @@ function toMobile(){
         el[i].classList.remove("dw");
         el[i].classList.add("mw");
     }
+    var ele = document.querySelectorAll("header");
+    for(var i = 0; i < ele.length; i++){
+        ele[i].classList.add("mheader");
+    }
 }
 
 function toDesktop(){
@@ -29,14 +33,26 @@ function toDesktop(){
         el[i].classList.remove("mw");
         el[i].classList.add("dw");
     }
-}
-
-function detectPlatform(){
-    if (screen.width < screen.height) {
-        toMobile();
-    } else {
-        toDesktop();
+    var ele = document.querySelectorAll("header");
+    for(var i = 0; i < ele.length; i++){
+        ele[i].classList.remove("mheader");
     }
 }
 
-detectPlatform();
+function detectPlatform(q){
+    if (q.matches) {
+        toDesktop();
+    } else {
+        toMobile();
+    }
+}
+
+// Create a MediaQueryList object
+var x = window.matchMedia("(min-aspect-ratio: 5/5)")
+
+detectPlatform(x);
+
+// Attach listener function on state changes
+x.addEventListener("change", function() {
+    detectPlatform(x);
+  }); 

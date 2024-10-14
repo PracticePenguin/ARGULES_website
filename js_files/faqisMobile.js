@@ -44,12 +44,20 @@ function faqToDesktop(){
     }
 }
 
-function faqdetectPlatform(){
-    if (screen.width < screen.height) {
-        faqToMobile();
-    } else {
+function faqdetectPlatform(q){
+    if (q.matches) {
         faqToDesktop();
+    } else {
+        faqToMobile();
     }
 }
 
-faqdetectPlatform();
+// Create a MediaQueryList object
+var x = window.matchMedia("(min-aspect-ratio: 5/5)")
+
+faqdetectPlatform(x);
+
+// Attach listener function on state changes
+x.addEventListener("change", function() {
+    faqdetectPlatform(x);
+  }); 

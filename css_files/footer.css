@@ -8,6 +8,13 @@ footer {
     border-radius: 10px;
     color: rgb(225, 225, 225);
     overflow: scroll;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+footer::-webkit-scrollbar {
+    display: none;
 }
 
 div.footdiv{

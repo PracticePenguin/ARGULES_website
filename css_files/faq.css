@@ -13,6 +13,13 @@ section {
     border-radius: 10px;
     overflow-y: scroll;
     overflow-x: hidden;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+section::-webkit-scrollbar {
+    display: none;
 }
 
 /*FAQ*/
@@ -24,7 +31,7 @@ section.faq {
     width: 60%;
     min-width: 1150px;
     margin: auto;
-    height: 600px;
+    height: 1200px;
     text-align: center;
     line-height: 2;
     position: relative;
@@ -49,10 +56,12 @@ ul.questions li{
 
 ul.questions h1{
     font-size: 32px;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
+    color: rgb(225, 174, 83);
 }
 
 ul.questions p{
-    font-size: 22px;
+    font-size: 24px;
 }
 
 /*Achievements*/
@@ -82,16 +91,22 @@ section.milestones h1{
 }
 
 ul.achievements{
-    list-style-type: none;
     display: grid;
     text-align: left;
     padding: 25px 40px;
     position: relative;
-    left: 40px;
+    left: 80px;
 }
 
 ul.achievements li{
     padding-top: 5px;
+    list-style-type: "⚓︎";
+    padding-left: 1ch;
+    font-size: 28px;
+}
+
+ul.achievements li::marker {
+    color: rgb(225, 174, 83);
 }
 
 ul.achievements h1{
@@ -103,25 +118,9 @@ ul.achievements p{
     font-size: 22px;
 }
 
-ul.inbl{
-    list-style-type: none;
-}
-
-ul.inbl li{
-    display: inline-block;
-    padding-right: 10px;
-}
-
-ul.inbl a{
+ul.achievements a{
     color: rgb(225, 174, 83);
     text-decoration: none;
-}
-
-.vl {
-    border-left: 6px solid rgb(225, 174, 83);
-    height: 28px;
-    position: relative;
-    top: 3px;
 }
 
 .hrline{
@@ -154,6 +153,11 @@ header {
     display: none !important;
 }
 
+.mheader {
+    background-size: 100% 150%;
+    background-position: 0px 10px;
+}
+
 section.m_milestones {
     background-color: rgba(11, 11, 11, 0.87);
     background-size: 100% 100%;
@@ -174,7 +178,6 @@ section.m_milestones h1{
 }
 
 ul.m_achievements{
-    list-style-type: none;
     display: grid;
     text-align: left;
     padding: 25px 40px;
@@ -184,15 +187,27 @@ ul.m_achievements{
 
 ul.m_achievements li{
     padding-top: 5px;
+    list-style-type: "⚓︎";
+    padding-left: 1ch;
+    font-size: 16px;
+}
+
+ul.m_achievements li::marker {
+    color: rgb(225, 174, 83); 
 }
 
 ul.m_achievements h1{
-    font-size: 16px;
+    font-size: 18px;
     font-family: Candara, "Trebuchet MS", "Segoe UI";
 }
 
 ul.m_achievements p{
     font-size: 14px;
+}
+
+ul.m_achievements a{
+    color: rgb(225, 174, 83);
+    text-decoration: none;
 }
 
 /*FAQ*/
@@ -203,7 +218,7 @@ section.m_faq {
     background-repeat: no-repeat;
     width: 90%;
     margin: auto;
-    height: 600px;
+    height: 1700px;
     text-align: center;
     line-height: 2;
     position: relative;
@@ -228,11 +243,13 @@ ul.m_questions{
 }
 
 ul.m_questions li{
-    padding-top: 30px;
+    padding-top: 25px;
 }
 
 ul.m_questions h1{
-    font-size: 28px;
+    font-size: 24px;
+    font-family: Candara, "Trebuchet MS", "Segoe UI";
+    color: rgb(225, 174, 83);
 }
 
 ul.m_questions p{

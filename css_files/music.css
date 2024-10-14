@@ -12,6 +12,13 @@ section {
     font-family: Candara, "Trebuchet MS", "Segoe UI";
     border-radius: 10px;
     overflow: scroll;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+section::-webkit-scrollbar {
+    display: none;
 }
 
 section.music {
@@ -35,19 +42,19 @@ section.music h1{
 }
 
 body{
-    background-image: url("../images/stewie_blur.jpg");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
+    background-image: url("../images/MYOWNSOUL_COVER_blur.png");    /*linear-gradient(rgb(43, 44, 54), rgb(20, 20, 31));*/
     background-attachment: fixed;
-    background-size: 100% 200%;
+    background-size: 100% 250%;
     min-height: 100vh;
     background-repeat: no-repeat;
     background-position: 0px -200px;
 }
 
 header {
-    background-image: url("../images/stewie.jpg");
-    background-size: 100% 200%;
+    background-image: url("../images/MYOWNSOUL_COVER.jpg");
+    background-size: 100% 250%;
     background-repeat: no-repeat;
-    background-position: 0px -50px;
+    background-position: 0px -160px;
 }
 
 ul.music_list{
@@ -102,6 +109,11 @@ ul.music_list a{
 
 .hidden{
     display: none !important;
+}
+
+.mheader {
+    background-size: 100% 150%;
+    background-position: 0px 10px;
 }
 
 section.m_music {
