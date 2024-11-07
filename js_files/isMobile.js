@@ -48,7 +48,7 @@ function detectPlatform(q){
 }
 
 // Create a MediaQueryList object
-var x = window.matchMedia("(min-aspect-ratio: 5/5)")
+var x = window.matchMedia("(min-aspect-ratio: 4/5)")
 
 detectPlatform(x);
 
